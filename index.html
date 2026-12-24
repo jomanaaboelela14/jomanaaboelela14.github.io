@@ -594,6 +594,24 @@ html {
     }
 }</style>
 
+<style>
+.navbar{background:linear-gradient(90deg,#222428,#36393e)!important}
+#home{background:linear-gradient(135deg,#222428,#55595f)!important;height:auto!important;min-height:100vh;display:flex;align-items:center;padding:7rem 0 3rem}
+.hero{display:flex;flex-wrap:wrap-reverse;align-items:center;justify-content:center;gap:4rem}
+.hero .homeContent{text-align:left!important;flex:1 1 20rem}
+.typing span{left:0;transform:none;color:#d9dadd}
+.photo{width:min(24rem,80vw);aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:12rem 12rem 2rem 2rem;border:8px solid #fff;background:#000;box-shadow:1.5rem 1.5rem 0 #d9dadd}
+.hbtn{display:inline-block;margin-top:1.5rem;padding:.8rem 2rem;border-radius:3rem;background:#d9dadd;color:#222428;font-weight:700;text-decoration:none}
+#about,#services,#contact{background:linear-gradient(135deg,#ffffff,#ececee)!important}
+#resume h2,#portfolio h2,#about h2,#services h2,#contact h2{color:#222428!important}
+.bg-primary,.contact-btn,#contact .btn-primary{background:linear-gradient(90deg,#3a3d42,#6b7077)!important;border-color:transparent!important;color:#fff}
+.serviceCard{border-top:6px solid #6b7077!important;box-shadow:0 10px 25px #22242822!important}
+.serviceCard:hover .card-title,#contact a:not(.btn){color:#6b7077!important}
+#footer{background:#222428!important}
+#home{background-color:#222428}.serviceCard .card-title:hover{color:#222428!important}
+.resumeItem,.resumeItem::before,.contactIcon,.border-primary{border-color:#6b7077!important}
+#contact a:not(.btn){color:#36393e!important}.backToTop{background:#6b7077!important}
+</style>
 </head>
 
 <body>
@@ -673,23 +691,10 @@ html {
 
 <!-- Start home section -->
 
-    <div id="home" class="vh-100">
-
-        <div class="container h-100 d-flex justify-content-center align-items-center">
-            <div class="homeContent text-center">
-                
-                <h2 class="fw-bold fg-white fs-5xl">I am Jomana Abo El Ela</h2>
-
-                <p class="typing fw-semibold fg-white fs-3xl">
+    <div id="home"><div class="container hero"><div class="homeContent"><h2 class="fw-bold fg-white fs-5xl">I am Jomana Abo El Ela</h2><p class="typing fw-semibold fg-white fs-3xl">
                     <span>Web Developer</span><span>Freelancer</span><span>Linguist</span><span>Problem Solver</span>
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
+                </p><a class="hbtn" href="#portfolio">See my work</a></div>
+<img class="photo" src="images/hero-img.jpg" onerror="this.onerror=null;this.src='images/hero-img.png'" alt="Jomana Abo El Ela"></div></div>
 <!-- End home section -->
 
 <div id="about" class="bg-2 py-5"><div class="container bg-white p-5 shadow-sm"><div class="text-center mb-5"><h2 class="fw-bold fg-body">About me</h2><div class="bg-primary mx-auto" style="width:50px;height:3px;"></div></div>
