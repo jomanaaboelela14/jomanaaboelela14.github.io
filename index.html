@@ -20,24 +20,43 @@ h3{margin:0 0 .25rem;font-size:1.2rem}
 p{margin:0 0 .75rem;color:var(--soft)}
 a{color:var(--accent);font-weight:600;overflow-wrap:anywhere}
 article{border-top:2px solid var(--line);padding:1.25rem 0}
+
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:1.25rem;justify-content:center;padding:.75rem;z-index:2}
+nav a{text-decoration:none;color:var(--ink)}
+html{scroll-behavior:smooth}
+header{background:linear-gradient(135deg,#172554,#2647d9 60%,#0f766e);color:#fff;text-align:center;padding:5rem 1.25rem}
+header p{color:#e5edff;max-width:34rem;margin:0 auto 1.5rem;font-size:1.25rem}
+.face{width:6rem;height:6rem;border-radius:50%;border:3px solid #fff;display:grid;place-items:center;margin:0 auto 1.25rem;font-size:2rem;font-weight:600}
+.btn{display:inline-block;background:#fff;color:#172554;padding:.7rem 1.6rem;border-radius:2rem;text-decoration:none}
+h2{text-align:center;scroll-margin-top:4rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem}
+.grid article{border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:.6rem;padding:1.25rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<nav><a href="#about">About</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header><div class="face" aria-hidden="true">JA</div><h1>Jomana Abo El Ela</h1><p>Front-end developer building responsive websites that help your business attract clients.</p><a class="btn" href="#contact">Let’s work together</a></header>
 <main>
-<h1>Jomana Abo El Ela</h1>
-<p>I’m a front-end web developer in Alexandria. I build responsive, interactive websites that help businesses attract clients. My background in phonetics and linguistics is an extra strength for language-focused projects.</p>
-<a href="#contact">Work with me</a>
-<h2>Services</h2>
+<h2 id="about">About</h2>
+<p>I’m a front-end web developer in Alexandria. I focus on the visitor’s journey, turning a website into a useful tool for your business. My background in phonetics and linguistics is an extra strength for language-focused projects.</p>
+<h2 id="services">Services</h2>
+<div class="grid">
 <article><h3>Responsive websites</h3><p>Sites that work well on phones and computers.</p></article>
 <article><h3>API integration</h3><p>Connecting your site to live data.</p></article>
 <article><h3>Language-focused websites</h3><p>Web projects that involve text, including Arabic.</p></article>
-<h2>Projects</h2>
+</div>
+<h2 id="work">Projects</h2>
+<div class="grid">
 <article><h3>Text summarization website</h3><p>A responsive website for summarizing text, built as my NTI graduation project (2026).</p><p><b>Tools:</b> HTML, CSS, JavaScript, Bootstrap, REST APIs.</p></article>
 <article><h3>Weather forecast website</h3><p>Shows real-time weather data and a three-day forecast (2026).</p><p><b>Tools:</b> HTML, CSS, JavaScript, Bootstrap, WeatherAPI, Fetch API.</p></article>
 <article><h3>Jawhar: Arabic text summarization</h3><p>A system that writes abstractive Arabic summaries using large language models and prompt engineering (2026).</p><p><b>Tools:</b> Python, pandas, spaCy, Stanza, CAMeL Tools, LLM APIs.</p></article>
-<h2>Skills and education</h2>
+</div>
+<h2 id="skills">Skills and education</h2>
+<div class="grid">
 <article><h3>Skills</h3><p>HTML, CSS, JavaScript, jQuery, Bootstrap, Python, regular expressions.</p><p>Languages: Arabic, English, Italian.</p></article>
 <article><h3>Education</h3><p>BA in Phonetics and Linguistics, Alexandria University (2022–2026).</p><p>Front-End Web Design diploma, National Telecommunication Institute, 120 hours.</p></article>
+</div>
 <h2 id="contact">Contact</h2>
 <p>Email: <a href="mailto:jomanaaboelela14@gmail.com">jomanaaboelela14@gmail.com</a></p>
 <p>LinkedIn: <a href="https://linkedin.com/in/jomana-abo-el-ela-a9b1b2280">jomana-abo-el-ela</a></p>
