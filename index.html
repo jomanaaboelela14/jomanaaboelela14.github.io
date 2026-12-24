@@ -32,11 +32,22 @@ h2{text-align:center;scroll-margin-top:4rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem}
 .grid article{border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:.6rem;padding:1.25rem}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem;align-items:center;max-width:58rem;margin:auto;text-align:left}
+.hero p{margin:0 0 1.5rem}
+.ph{display:grid;place-items:center;border:2px dashed currentColor;border-radius:.6rem;min-height:9rem;margin-bottom:.75rem}
+.hero .ph{min-height:18rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-bottom:1rem}
+.tabs button{font:inherit;padding:.4rem 1.1rem;border:2px solid var(--accent);border-radius:2rem;background:none;color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--accent);color:var(--bg)}
+.panel{text-align:center}
+.time{border-left:3px solid var(--accent);padding-left:1.25rem}
+.time h3{margin-top:1.25rem}
 </style>
 </head>
 <body>
 <nav><a href="#about">About</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
-<header><div class="face" aria-hidden="true">JA</div><h1>Jomana Abo El Ela</h1><p>Front-end developer building responsive websites that help your business attract clients.</p><a class="btn" href="#contact">Let’s work together</a></header>
+<header><div class="hero"><div><h1>Hi, I’m Jomana</h1><p>A front-end developer building responsive websites that help your business attract clients.</p><a class="btn" href="#work">See my work</a></div><div class="ph">Your photo</div></div></header>
 <main>
 <h2 id="about">About</h2>
 <p>I’m a front-end web developer in Alexandria. I focus on the visitor’s journey, turning a website into a useful tool for your business. My background in phonetics and linguistics is an extra strength for language-focused projects.</p>
@@ -48,18 +59,24 @@ h2{text-align:center;scroll-margin-top:4rem}
 </div>
 <h2 id="work">Projects</h2>
 <div class="grid">
-<article><h3>Text summarization website</h3><p>A responsive website for summarizing text, built as my NTI graduation project (2026).</p><p><b>Tools:</b> HTML, CSS, JavaScript, Bootstrap, REST APIs.</p></article>
-<article><h3>Weather forecast website</h3><p>Shows real-time weather data and a three-day forecast (2026).</p><p><b>Tools:</b> HTML, CSS, JavaScript, Bootstrap, WeatherAPI, Fetch API.</p></article>
-<article><h3>Jawhar: Arabic text summarization</h3><p>A system that writes abstractive Arabic summaries using large language models and prompt engineering (2026).</p><p><b>Tools:</b> Python, pandas, spaCy, Stanza, CAMeL Tools, LLM APIs.</p></article>
+<article><div class="ph">Screenshot</div><h3>Text summarization website</h3><p>A responsive website for summarizing text, built as my NTI graduation project (2026).</p><p><b>Tools:</b> HTML, CSS, JavaScript, Bootstrap, REST APIs.</p><p>View project (link coming soon)</p></article>
+<article><div class="ph">Screenshot</div><h3>Weather forecast website</h3><p>Shows real-time weather data and a three-day forecast (2026).</p><p><b>Tools:</b> HTML, CSS, JavaScript, Bootstrap, WeatherAPI, Fetch API.</p><p>View project (link coming soon)</p></article>
+<article><div class="ph">Screenshot</div><h3>Jawhar: Arabic text summarization</h3><p>A system that writes abstractive Arabic summaries using large language models and prompt engineering (2026).</p><p><b>Tools:</b> Python, pandas, spaCy, Stanza, CAMeL Tools, LLM APIs.</p><p>View project (link coming soon)</p></article>
 </div>
-<h2 id="skills">Skills and education</h2>
-<div class="grid">
-<article><h3>Skills</h3><p>HTML, CSS, JavaScript, jQuery, Bootstrap, Python, regular expressions.</p><p>Languages: Arabic, English, Italian.</p></article>
-<article><h3>Education</h3><p>BA in Phonetics and Linguistics, Alexandria University (2022–2026).</p><p>Front-End Web Design diploma, National Telecommunication Institute, 120 hours.</p></article>
-</div>
+<h2 id="skills">Skills</h2>
+<div class="tabs"><button aria-pressed="true" data-t="0">Front-end</button><button aria-pressed="false" data-t="1">Python and NLP</button><button aria-pressed="false" data-t="2">Languages</button></div>
+<p class="panel">HTML, CSS, JavaScript, jQuery, Bootstrap, API integration</p>
+<p class="panel" hidden>Python, regular expressions, NLTK, spaCy, Stanza, CAMeL Tools, prompt engineering</p>
+<p class="panel" hidden>Arabic, English, Italian</p>
+<h2>Experience and education</h2>
+<div class="time"><h3>Front-end web developer, NTI</h3><p>2026. Built responsive, interactive websites.</p><h3>Front-End Web Design diploma, NTI</h3><p>2026, 120 hours.</p><h3>BA in Phonetics and Linguistics, Alexandria University</h3><p>2022–2026, GPA 3.70/4.00.</p></div>
 <h2 id="contact">Contact</h2>
 <p>Email: <a href="mailto:jomanaaboelela14@gmail.com">jomanaaboelela14@gmail.com</a></p>
 <p>LinkedIn: <a href="https://linkedin.com/in/jomana-abo-el-ela-a9b1b2280">jomana-abo-el-ela</a></p>
 </main>
+<script>
+var b=document.querySelectorAll('.tabs button'),n=document.querySelectorAll('.panel');
+b.forEach(function(x){x.onclick=function(){b.forEach(function(y,i){y.setAttribute('aria-pressed',y===x);n[i].hidden=y!==x})}});
+</script>
 </body>
 </html>
